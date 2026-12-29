@@ -1,5 +1,5 @@
 import { ThemeProvider } from "./Context/ThemeContext";
-import { followerStats, overviewStats } from "./Data/Dashboarddata.jsx";
+import { followerStats, overviewStats } from "./Data/DashboardData.jsx";
 import { Header } from "./Components/Header";
 import { FollowerCard } from "./Components/FollowerCard";
 import { OverviewCard } from "./Components/OverviewCard";
